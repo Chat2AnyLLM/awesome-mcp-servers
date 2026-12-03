@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-03T08:28:15Z",
-  "count": 389,
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -83,6 +83,29 @@
         "remote": {
           "type": "http",
           "url": "https://mcp.process.st/"
+        }
+      },
+      "source": "Local Servers",
+      "license": "Proprietary"
+    },
+    {
+      "name": "revenue-scout-mcp",
+      "display_name": "Revenue Scout MCP",
+      "slug": "revenue-scout-mcp",
+      "title": "Revenue Scout MCP",
+      "description": "Revenue Scout's hosted MCP server lets sales teams review saved leads from public social posts and prepare replies for human review. Access requires a Revenue Scout account and scoped authorization.",
+      "url": "https://revenuescout.ai/product/agents",
+      "tags": [
+        "sales",
+        "lead-review",
+        "oauth"
+      ],
+      "category": "productivity",
+      "author": "akii-technologies",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://revenuescout.ai/api/mcp"
         }
       },
       "source": "Local Servers",
