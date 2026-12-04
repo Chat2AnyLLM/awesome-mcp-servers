@@ -1,0 +1,17 @@
+slug: mimikflow-mcp
+title: MimikFlow MCP
+description: Work hot sales leads from an AI assistant with MimikFlow, an AI SDR. See dated buying signals, post engagers and profile visitors, follow up on LinkedIn, email and WhatsApp, see who to call first, approve replies and track booked meetings. Requires a paid MimikFlow account (14-day free trial) and OAuth 2.1 with PKCE. Hosted proprietary service.
+url: https://mimikflow.com/features/mcp
+tags:
+  - sales
+  - lead-generation
+  - outreach
+  - crm
+  - oauth
+category: productivity
+author: mohamedalani
+license: Proprietary
+installations:
+  remote:
+    type: http
+    url: https://mimikflow.com/api/mcp
