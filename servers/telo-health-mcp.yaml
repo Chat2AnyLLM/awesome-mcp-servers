@@ -1,0 +1,16 @@
+slug: telo-health-mcp
+title: Telo Health MCP
+description: Query daily sleep, HRV, exercise totals, readiness scores, and workout events synced to Telo from Apple Health. Pair with the Telo iPhone app over OAuth. The Claude plugin also documents a Health Log write option.
+url: https://telo.blynkai.app/apple-health-mcp/
+tags:
+  - apple-health
+  - wearables
+  - wellness
+  - oauth
+category: data
+author: weiweiwang
+license: Proprietary
+installations:
+  remote:
+    type: http
+    url: https://api.incubator.blynkai.app/v1/health/mcp
