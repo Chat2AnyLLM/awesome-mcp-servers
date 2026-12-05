@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-04T22:53:26Z",
-  "count": 389,
+  "generated_at": "2026-12-05T01:48:52Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -118,6 +118,30 @@
       "source": "Local Servers",
       "docker": "ghcr.io/sandbaseai/sandbase-harness-mcp:0.3.8",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "telo-health-mcp",
+      "display_name": "Telo Health MCP",
+      "slug": "telo-health-mcp",
+      "title": "Telo Health MCP",
+      "description": "Query daily sleep, HRV, exercise totals, readiness scores, and workout events synced to Telo from Apple Health. Pair with the Telo iPhone app over OAuth. The Claude plugin also documents a Health Log write option.",
+      "url": "https://telo.blynkai.app/apple-health-mcp/",
+      "tags": [
+        "apple-health",
+        "wearables",
+        "wellness",
+        "oauth"
+      ],
+      "category": "data",
+      "author": "weiweiwang",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://api.incubator.blynkai.app/v1/health/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "Proprietary"
     },
     {
       "name": "worklittle-jobs",
