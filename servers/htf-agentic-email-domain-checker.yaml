@@ -1,0 +1,20 @@
+slug: htf-agentic-email-domain-checker
+name: htf-agentic-email-domain-checker
+title: "Email & Domain Auth Checker | HTF Agentic"
+description: "Check MX, SPF, DKIM and DMARC records and email-domain signals without probing mailboxes. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/email-domain-checker"
+homepage: "https://howthtechnologyfactory.pro/products/email-domain-checker.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/email-domain-checker"
+tags:
+  - "apify"
+  - "dns"
+  - "domain-audit"
+  - "email-authentication"
+category: security
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker"

@@ -1,0 +1,20 @@
+slug: htf-agentic-linkedin-profile-evidence-review
+name: htf-agentic-linkedin-profile-evidence-review
+title: "LinkedIn Profile Evidence Review | HTF Agentic"
+description: "Review supplied professional records with source references, dates and date warnings. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/linkedin-profile-evidence-review"
+homepage: "https://howthtechnologyfactory.pro/products/linkedin-profile-evidence-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/linkedin-profile-evidence-review"
+tags:
+  - "apify"
+  - "linkedin"
+  - "evidence-review"
+  - "professional-records"
+category: productivity
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review"

@@ -1,0 +1,20 @@
+slug: htf-agentic-reddit-thread-evidence-review
+name: htf-agentic-reddit-thread-evidence-review
+title: "Reddit Thread Evidence Review | HTF Agentic"
+description: "Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/reddit-thread-evidence-review"
+homepage: "https://howthtechnologyfactory.pro/products/reddit-thread-evidence-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/reddit-thread-evidence-review"
+tags:
+  - "apify"
+  - "reddit"
+  - "wikipedia"
+  - "evidence-review"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review"

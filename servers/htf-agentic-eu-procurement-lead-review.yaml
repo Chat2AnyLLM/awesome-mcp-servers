@@ -1,0 +1,20 @@
+slug: htf-agentic-eu-procurement-lead-review
+name: htf-agentic-eu-procurement-lead-review
+title: "EU Procurement Lead Review | HTF Agentic"
+description: "Review published EU tenders by CPV and prioritise leads by the original tender dates. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/eu-procurement-lead-review"
+homepage: "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/eu-procurement-lead-review"
+tags:
+  - "apify"
+  - "eu-procurement"
+  - "tenders"
+  - "cpv"
+category: productivity
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review"

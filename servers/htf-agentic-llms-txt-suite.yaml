@@ -1,0 +1,20 @@
+slug: htf-agentic-llms-txt-suite
+name: htf-agentic-llms-txt-suite
+title: "llms.txt Suite | HTF Agentic"
+description: "Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/llms-txt-suite"
+homepage: "https://howthtechnologyfactory.pro/products/llms-txt-suite.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/llms-txt-suite"
+tags:
+  - "apify"
+  - "llms-txt"
+  - "website-audit"
+  - "ai-discovery"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite"

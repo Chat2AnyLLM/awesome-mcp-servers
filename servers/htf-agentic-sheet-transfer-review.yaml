@@ -1,0 +1,20 @@
+slug: htf-agentic-sheet-transfer-review
+name: htf-agentic-sheet-transfer-review
+title: "Sheet Transfer Review | HTF Agentic"
+description: "Preview and verify a bounded Google Sheets transfer into a new tab with typed values. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/sheet-transfer-review"
+homepage: "https://howthtechnologyfactory.pro/products/sheet-transfer-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/sheet-transfer-review"
+tags:
+  - "apify"
+  - "google-sheets"
+  - "data-transfer"
+  - "verification"
+category: productivity
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review"

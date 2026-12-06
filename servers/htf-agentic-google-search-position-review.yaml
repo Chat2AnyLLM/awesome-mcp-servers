@@ -1,0 +1,20 @@
+slug: htf-agentic-google-search-position-review
+name: htf-agentic-google-search-position-review
+title: "Google Search Position Review | HTF Agentic"
+description: "Compare domain positions and leading landing pages across two comparable Google Search samples. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/google-search-position-review"
+homepage: "https://howthtechnologyfactory.pro/products/google-search-position-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/google-search-position-review"
+tags:
+  - "apify"
+  - "llms-txt"
+  - "website-audit"
+  - "ai-discovery"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review"

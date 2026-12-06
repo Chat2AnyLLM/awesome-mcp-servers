@@ -1,0 +1,20 @@
+slug: htf-agentic-sanctions-screening
+name: htf-agentic-sanctions-screening
+title: "Sanctions Screening | HTF Agentic"
+description: "Screen names against sanctions and PEP watchlists, with monitoring and export tools. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/sanctions-screening"
+homepage: "https://howthtechnologyfactory.pro/products/sanctions-screening.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/sanctions-screening"
+tags:
+  - "apify"
+  - "validation"
+  - "business-data"
+  - "review"
+category: security
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening"

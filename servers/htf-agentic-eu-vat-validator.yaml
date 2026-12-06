@@ -1,0 +1,20 @@
+slug: htf-agentic-eu-vat-validator
+name: htf-agentic-eu-vat-validator
+title: "EU VAT Validator (VIES) | HTF Agentic"
+description: "Bulk-check EU VAT IDs against VIES and return validation details for invoice review. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/eu-vat-validator"
+homepage: "https://howthtechnologyfactory.pro/products/eu-vat-validator.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/eu-vat-validator"
+tags:
+  - "apify"
+  - "validation"
+  - "business-data"
+  - "review"
+category: data
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator"

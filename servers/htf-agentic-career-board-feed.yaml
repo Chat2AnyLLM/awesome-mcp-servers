@@ -1,0 +1,20 @@
+slug: htf-agentic-career-board-feed
+name: htf-agentic-career-board-feed
+title: "Career Board Feed | HTF Agentic"
+description: "Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/career-board-feed"
+homepage: "https://howthtechnologyfactory.pro/products/career-board-feed.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/career-board-feed"
+tags:
+  - "apify"
+  - "careers"
+  - "job-boards"
+  - "feed"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed"

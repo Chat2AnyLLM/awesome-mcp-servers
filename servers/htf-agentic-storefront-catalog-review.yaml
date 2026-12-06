@@ -1,0 +1,20 @@
+slug: htf-agentic-storefront-catalog-review
+name: htf-agentic-storefront-catalog-review
+title: "Storefront Catalog Review | HTF Agentic"
+description: "Review public Shopify and WooCommerce prices and availability with source and currency. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/storefront-catalog-review"
+homepage: "https://howthtechnologyfactory.pro/products/storefront-catalog-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/storefront-catalog-review"
+tags:
+  - "apify"
+  - "shopify"
+  - "woocommerce"
+  - "catalogue"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review"

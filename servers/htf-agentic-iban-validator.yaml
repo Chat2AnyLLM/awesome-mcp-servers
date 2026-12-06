@@ -1,0 +1,20 @@
+slug: htf-agentic-iban-validator
+name: htf-agentic-iban-validator
+title: "IBAN Validator | HTF Agentic"
+description: "Bulk-check IBAN checksums and country structures for customer or supplier payment review. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/iban-validator"
+homepage: "https://howthtechnologyfactory.pro/products/iban-validator.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/iban-validator"
+tags:
+  - "apify"
+  - "validation"
+  - "business-data"
+  - "review"
+category: data
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/iban-validator"

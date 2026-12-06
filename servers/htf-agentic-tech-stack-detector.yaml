@@ -1,0 +1,20 @@
+slug: htf-agentic-tech-stack-detector
+name: htf-agentic-tech-stack-detector
+title: "Website Technology Detector | HTF Agentic"
+description: "Identify website technologies for lead qualification and competitor research. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/tech-stack-detector"
+homepage: "https://howthtechnologyfactory.pro/products/tech-stack-detector.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/tech-stack-detector"
+tags:
+  - "apify"
+  - "web-research"
+  - "technology-detection"
+  - "lead-qualification"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector"

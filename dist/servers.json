@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-06T11:10:08Z",
-  "count": 389,
+  "generated_at": "2026-12-06T14:20:00Z",
+  "count": 447,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -26,6 +26,1630 @@
       },
       "source": "Local Servers",
       "license": "Proprietary"
+    },
+    {
+      "slug": "htf-agentic-accenture-jobs-api",
+      "name": "htf-agentic-accenture-jobs-api",
+      "title": "Accenture Jobs API | HTF Agentic",
+      "description": "Collect Accenture job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/accenture-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/accenture-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/accenture-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/accenture-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-accenture-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-bankofamerica-jobs-api",
+      "name": "htf-agentic-bankofamerica-jobs-api",
+      "title": "Bank of America Jobs API | HTF Agentic",
+      "description": "Collect Bank of America job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/bankofamerica-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/bankofamerica-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-bankofamerica-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-career-board-feed",
+      "name": "htf-agentic-career-board-feed",
+      "title": "Career Board Feed | HTF Agentic",
+      "description": "Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/career-board-feed",
+      "homepage": "https://howthtechnologyfactory.pro/products/career-board-feed.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/career-board-feed"
+      },
+      "tags": [
+        "apify",
+        "careers",
+        "job-boards",
+        "feed"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed"
+        }
+      },
+      "display_name": "htf-agentic-career-board-feed",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-career-site-posting-index",
+      "name": "htf-agentic-career-site-posting-index",
+      "title": "Career Site Posting Index | HTF Agentic",
+      "description": "Find source-linked postings by employer domain and check whether saved jobs were removed. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/career-site-posting-index",
+      "homepage": "https://howthtechnologyfactory.pro/products/career-site-posting-index.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/career-site-posting-index"
+      },
+      "tags": [
+        "apify",
+        "job-search",
+        "employer-domains",
+        "change-review"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index"
+        }
+      },
+      "display_name": "htf-agentic-career-site-posting-index",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-company-profile-evidence-review",
+      "name": "htf-agentic-company-profile-evidence-review",
+      "title": "Company Profile Evidence Review | HTF Agentic",
+      "description": "Review company links, listed websites and dated staffing figures with source evidence. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/company-profile-evidence-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/company-profile-evidence-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/company-profile-evidence-review"
+      },
+      "tags": [
+        "apify",
+        "web-research",
+        "technology-detection",
+        "lead-qualification"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/company-profile-evidence-review"
+        }
+      },
+      "display_name": "htf-agentic-company-profile-evidence-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-domain-health-audit",
+      "name": "htf-agentic-domain-health-audit",
+      "title": "Domain Health Audit | HTF Agentic",
+      "description": "Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/domain-health-audit",
+      "homepage": "https://howthtechnologyfactory.pro/products/domain-health-audit.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/domain-health-audit"
+      },
+      "tags": [
+        "apify",
+        "dns",
+        "domain-audit",
+        "email-authentication"
+      ],
+      "category": "security",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit"
+        }
+      },
+      "display_name": "htf-agentic-domain-health-audit",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-dropbox-jobs-api",
+      "name": "htf-agentic-dropbox-jobs-api",
+      "title": "Dropbox Jobs API | HTF Agentic",
+      "description": "Collect Dropbox job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/dropbox-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/dropbox-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-dropbox-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-email-domain-checker",
+      "name": "htf-agentic-email-domain-checker",
+      "title": "Email & Domain Auth Checker | HTF Agentic",
+      "description": "Check MX, SPF, DKIM and DMARC records and email-domain signals without probing mailboxes. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/email-domain-checker",
+      "homepage": "https://howthtechnologyfactory.pro/products/email-domain-checker.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/email-domain-checker"
+      },
+      "tags": [
+        "apify",
+        "dns",
+        "domain-audit",
+        "email-authentication"
+      ],
+      "category": "security",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker"
+        }
+      },
+      "display_name": "htf-agentic-email-domain-checker",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-employer-job-change-monitor",
+      "name": "htf-agentic-employer-job-change-monitor",
+      "title": "Employer Job Change Monitor | HTF Agentic",
+      "description": "Review public Lever jobs entering a saved search, changing or needing a source check. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/employer-job-change-monitor",
+      "homepage": "https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/employer-job-change-monitor"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-change-monitor"
+        }
+      },
+      "display_name": "htf-agentic-employer-job-change-monitor",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-employer-job-search-pay-review",
+      "name": "htf-agentic-employer-job-search-pay-review",
+      "title": "Employer Job Search and Pay Review | HTF Agentic",
+      "description": "Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/employer-job-search-pay-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/employer-job-search-pay-review"
+      },
+      "tags": [
+        "apify",
+        "job-search",
+        "compensation",
+        "employer-boards"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review"
+        }
+      },
+      "display_name": "htf-agentic-employer-job-search-pay-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-eu-procurement-lead-review",
+      "name": "htf-agentic-eu-procurement-lead-review",
+      "title": "EU Procurement Lead Review | HTF Agentic",
+      "description": "Review published EU tenders by CPV and prioritise leads by the original tender dates. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/eu-procurement-lead-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/eu-procurement-lead-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/eu-procurement-lead-review"
+      },
+      "tags": [
+        "apify",
+        "eu-procurement",
+        "tenders",
+        "cpv"
+      ],
+      "category": "productivity",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-procurement-lead-review"
+        }
+      },
+      "display_name": "htf-agentic-eu-procurement-lead-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-eu-vat-validator",
+      "name": "htf-agentic-eu-vat-validator",
+      "title": "EU VAT Validator (VIES) | HTF Agentic",
+      "description": "Bulk-check EU VAT IDs against VIES and return validation details for invoice review. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/eu-vat-validator",
+      "homepage": "https://howthtechnologyfactory.pro/products/eu-vat-validator.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/eu-vat-validator"
+      },
+      "tags": [
+        "apify",
+        "validation",
+        "business-data",
+        "review"
+      ],
+      "category": "data",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator"
+        }
+      },
+      "display_name": "htf-agentic-eu-vat-validator",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-facebook-comment-thread-audit",
+      "name": "htf-agentic-facebook-comment-thread-audit",
+      "title": "Facebook Comment Thread Audit | HTF Agentic",
+      "description": "Audit saved Facebook comment threads and spot replies with missing parent records. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/facebook-comment-thread-audit",
+      "homepage": "https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/facebook-comment-thread-audit"
+      },
+      "tags": [
+        "apify",
+        "facebook",
+        "comments",
+        "data-quality"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit"
+        }
+      },
+      "display_name": "htf-agentic-facebook-comment-thread-audit",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-facebook-page-identity-review",
+      "name": "htf-agentic-facebook-page-identity-review",
+      "title": "Facebook Page Identity Review | HTF Agentic",
+      "description": "Find source-backed Facebook Page links and compare dated Page records for identity changes. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/facebook-page-identity-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/facebook-page-identity-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/facebook-page-identity-review"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-page-identity-review"
+        }
+      },
+      "display_name": "htf-agentic-facebook-page-identity-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-facebook-post-change-review",
+      "name": "htf-agentic-facebook-post-change-review",
+      "title": "Facebook Page Post Change Review | HTF Agentic",
+      "description": "Review changes in reported likes, comments and shares across two Facebook Page samples. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/facebook-post-change-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/facebook-post-change-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/facebook-post-change-review"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review"
+        }
+      },
+      "display_name": "htf-agentic-facebook-post-change-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-food-venue-review",
+      "name": "htf-agentic-food-venue-review",
+      "title": "UK Food Venue Finder | HTF Agentic",
+      "description": "Compare UK food venue samples and recheck a shortlist against official hygiene inspection records. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/food-venue-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/food-venue-review"
+      },
+      "tags": [
+        "apify",
+        "uk",
+        "food-hygiene",
+        "venue-research"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review"
+        }
+      },
+      "display_name": "htf-agentic-food-venue-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-google-maps-place-review",
+      "name": "htf-agentic-google-maps-place-review",
+      "title": "Google Maps Place ID Review | HTF Agentic",
+      "description": "Review supplied location rows before linking them to Google Maps. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/google-maps-place-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/google-maps-place-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/google-maps-place-review"
+      },
+      "tags": [
+        "apify",
+        "web-research",
+        "technology-detection",
+        "lead-qualification"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review"
+        }
+      },
+      "display_name": "htf-agentic-google-maps-place-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-google-search-position-review",
+      "name": "htf-agentic-google-search-position-review",
+      "title": "Google Search Position Review | HTF Agentic",
+      "description": "Compare domain positions and leading landing pages across two comparable Google Search samples. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/google-search-position-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/google-search-position-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/google-search-position-review"
+      },
+      "tags": [
+        "apify",
+        "llms-txt",
+        "website-audit",
+        "ai-discovery"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review"
+        }
+      },
+      "display_name": "htf-agentic-google-search-position-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-google-trends-history-review",
+      "name": "htf-agentic-google-trends-history-review",
+      "title": "Google Trends History Review | HTF Agentic",
+      "description": "Review Google Trends CSVs or licensed archives for leaders, missing periods and source values. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/google-trends-history-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/google-trends-history-review"
+      },
+      "tags": [
+        "apify",
+        "google-trends",
+        "history",
+        "csv"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review"
+        }
+      },
+      "display_name": "htf-agentic-google-trends-history-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-homedepot-jobs-api",
+      "name": "htf-agentic-homedepot-jobs-api",
+      "title": "Home Depot Jobs API | HTF Agentic",
+      "description": "Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/homedepot-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/homedepot-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/homedepot-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/homedepot-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-homedepot-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-htf-instagram-discovery",
+      "name": "htf-agentic-htf-instagram-discovery",
+      "title": "Instagram Content Test Planner | HTF Agentic",
+      "description": "Compare two public Instagram feeds, plan format tests and review three post pairs after publishing. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+      "homepage": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/htf-instagram-discovery"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery"
+        }
+      },
+      "display_name": "htf-agentic-htf-instagram-discovery",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-iban-validator",
+      "name": "htf-agentic-iban-validator",
+      "title": "IBAN Validator | HTF Agentic",
+      "description": "Bulk-check IBAN checksums and country structures for customer or supplier payment review. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/iban-validator",
+      "homepage": "https://howthtechnologyfactory.pro/products/iban-validator.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/iban-validator"
+      },
+      "tags": [
+        "apify",
+        "validation",
+        "business-data",
+        "review"
+      ],
+      "category": "data",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/iban-validator"
+        }
+      },
+      "display_name": "htf-agentic-iban-validator",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-job-search-eligibility-review",
+      "name": "htf-agentic-job-search-eligibility-review",
+      "title": "Job Search and Eligibility Review | HTF Agentic",
+      "description": "Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/job-search-eligibility-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/job-search-eligibility-review"
+      },
+      "tags": [
+        "apify",
+        "job-search",
+        "eligibility",
+        "usa-jobs"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review"
+        }
+      },
+      "display_name": "htf-agentic-job-search-eligibility-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-jobs-api-all-sources",
+      "name": "htf-agentic-jobs-api-all-sources",
+      "title": "Jobs API - All Sources | HTF Agentic",
+      "description": "Collect roles from supported careers platforms, with a common schema, change detection and reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+      "homepage": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/jobs-api-all-sources"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources"
+        }
+      },
+      "display_name": "htf-agentic-jobs-api-all-sources",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-keyword-demand-evidence",
+      "name": "htf-agentic-keyword-demand-evidence",
+      "title": "Keyword Planner Export Review | HTF Agentic",
+      "description": "Review Google Keyword Planner exports, keeping search ranges, missing values and bid currency. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/keyword-demand-evidence",
+      "homepage": "https://howthtechnologyfactory.pro/products/keyword-planner-export-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/keyword-demand-evidence"
+      },
+      "tags": [
+        "apify",
+        "keyword-planner",
+        "search-volume",
+        "csv"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/keyword-demand-evidence"
+        }
+      },
+      "display_name": "htf-agentic-keyword-demand-evidence",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-legal-entity-identity-review",
+      "name": "htf-agentic-legal-entity-identity-review",
+      "title": "Legal Entity Identity Review | HTF Agentic",
+      "description": "Review legal names and countries against LEI records, with ambiguity flags and dated evidence. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/legal-entity-identity-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/legal-entity-identity-review"
+      },
+      "tags": [
+        "apify",
+        "lei",
+        "legal-entities",
+        "identity-review"
+      ],
+      "category": "data",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review"
+        }
+      },
+      "display_name": "htf-agentic-legal-entity-identity-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-linkedin-post-timeline-review",
+      "name": "htf-agentic-linkedin-post-timeline-review",
+      "title": "LinkedIn Profile Post Timeline Review | HTF Agentic",
+      "description": "Compare authorised LinkedIn post snapshots for new posts, text changes and available counts. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/linkedin-post-timeline-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/linkedin-post-timeline-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/linkedin-post-timeline-review"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-timeline-review"
+        }
+      },
+      "display_name": "htf-agentic-linkedin-post-timeline-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-linkedin-post-topic-review",
+      "name": "htf-agentic-linkedin-post-topic-review",
+      "title": "LinkedIn Post Topic Review | HTF Agentic",
+      "description": "Review LinkedIn post leads with matching topics, original rank and direct source links. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/linkedin-post-topic-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/linkedin-post-topic-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/linkedin-post-topic-review"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-post-topic-review"
+        }
+      },
+      "display_name": "htf-agentic-linkedin-post-topic-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-linkedin-profile-evidence-review",
+      "name": "htf-agentic-linkedin-profile-evidence-review",
+      "title": "LinkedIn Profile Evidence Review | HTF Agentic",
+      "description": "Review supplied professional records with source references, dates and date warnings. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/linkedin-profile-evidence-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/linkedin-profile-evidence-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/linkedin-profile-evidence-review"
+      },
+      "tags": [
+        "apify",
+        "linkedin",
+        "evidence-review",
+        "professional-records"
+      ],
+      "category": "productivity",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/linkedin-profile-evidence-review"
+        }
+      },
+      "display_name": "htf-agentic-linkedin-profile-evidence-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-llms-txt-generator",
+      "name": "htf-agentic-llms-txt-generator",
+      "title": "llms.txt Generator | HTF Agentic",
+      "description": "Generate llms.txt from a website's public pages and metadata. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/llms-txt-generator",
+      "homepage": "https://howthtechnologyfactory.pro/products/llms-txt-generator.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/llms-txt-generator"
+      },
+      "tags": [
+        "apify",
+        "llms-txt",
+        "website-audit",
+        "ai-discovery"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator"
+        }
+      },
+      "display_name": "htf-agentic-llms-txt-generator",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-llms-txt-suite",
+      "name": "htf-agentic-llms-txt-suite",
+      "title": "llms.txt Suite | HTF Agentic",
+      "description": "Generate, audit and monitor llms.txt, with an AI-readiness score and a publishable file. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/llms-txt-suite",
+      "homepage": "https://howthtechnologyfactory.pro/products/llms-txt-suite.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/llms-txt-suite"
+      },
+      "tags": [
+        "apify",
+        "llms-txt",
+        "website-audit",
+        "ai-discovery"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite"
+        }
+      },
+      "display_name": "htf-agentic-llms-txt-suite",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-lowes-jobs-api",
+      "name": "htf-agentic-lowes-jobs-api",
+      "title": "Lowe's Jobs API | HTF Agentic",
+      "description": "Collect Lowe's job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/lowes-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/lowes-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/lowes-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/lowes-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-lowes-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-meta-ad-change-review",
+      "name": "htf-agentic-meta-ad-change-review",
+      "title": "Meta Ad Library Change Review | HTF Agentic",
+      "description": "Compare two dated Meta Ad Library samples and review changes with source evidence. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/meta-ad-change-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/meta-ad-change-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/meta-ad-change-review"
+      },
+      "tags": [
+        "apify",
+        "meta",
+        "advertising",
+        "change-review"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review"
+        }
+      },
+      "display_name": "htf-agentic-meta-ad-change-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-pdf-toolkit",
+      "name": "htf-agentic-pdf-toolkit",
+      "title": "PDF Toolkit | HTF Agentic",
+      "description": "Merge, split, compress, convert, rotate and watermark PDFs, including batch jobs. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/pdf-toolkit",
+      "homepage": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/pdf-toolkit"
+      },
+      "tags": [
+        "apify",
+        "pdf",
+        "documents",
+        "batch-processing"
+      ],
+      "category": "file-systems",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit"
+        }
+      },
+      "display_name": "htf-agentic-pdf-toolkit",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-professional-people-evidence-search",
+      "name": "htf-agentic-professional-people-evidence-search",
+      "title": "Professional People Evidence Search | HTF Agentic",
+      "description": "Find a bounded list of people with public employer evidence and a source link for each match. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/professional-people-evidence-search",
+      "homepage": "https://howthtechnologyfactory.pro/products/professional-people-evidence-search.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/professional-people-evidence-search"
+      },
+      "tags": [
+        "apify",
+        "web-research",
+        "technology-detection",
+        "lead-qualification"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/professional-people-evidence-search"
+        }
+      },
+      "display_name": "htf-agentic-professional-people-evidence-search",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-reddit-thread-evidence-review",
+      "name": "htf-agentic-reddit-thread-evidence-review",
+      "title": "Reddit Thread Evidence Review | HTF Agentic",
+      "description": "Find Reddit threads cited by Wikipedia or compare metrics in authorised dated datasets. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/reddit-thread-evidence-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/reddit-thread-evidence-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/reddit-thread-evidence-review"
+      },
+      "tags": [
+        "apify",
+        "reddit",
+        "wikipedia",
+        "evidence-review"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/reddit-thread-evidence-review"
+        }
+      },
+      "display_name": "htf-agentic-reddit-thread-evidence-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-retail-catalog-change-evidence",
+      "name": "htf-agentic-retail-catalog-change-evidence",
+      "title": "Barcode Price History | HTF Agentic",
+      "description": "Compare dated barcode price observations from Open Prices by retailer, date and currency. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/retail-catalog-change-evidence",
+      "homepage": "https://howthtechnologyfactory.pro/products/barcode-price-history.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/retail-catalog-change-evidence"
+      },
+      "tags": [
+        "apify",
+        "barcode",
+        "price-history",
+        "open-prices"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence"
+        }
+      },
+      "display_name": "htf-agentic-retail-catalog-change-evidence",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-sanctions-screening",
+      "name": "htf-agentic-sanctions-screening",
+      "title": "Sanctions Screening | HTF Agentic",
+      "description": "Screen names against sanctions and PEP watchlists, with monitoring and export tools. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/sanctions-screening",
+      "homepage": "https://howthtechnologyfactory.pro/products/sanctions-screening.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/sanctions-screening"
+      },
+      "tags": [
+        "apify",
+        "validation",
+        "business-data",
+        "review"
+      ],
+      "category": "security",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening"
+        }
+      },
+      "display_name": "htf-agentic-sanctions-screening",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-sheet-keyed-reconciliation",
+      "name": "htf-agentic-sheet-keyed-reconciliation",
+      "title": "Google Sheets Keyed Reconciliation | HTF Agentic",
+      "description": "Preview Google Sheets changes by SKU, verify approved writes, and export the review. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/sheet-keyed-reconciliation",
+      "homepage": "https://howthtechnologyfactory.pro/products/sheet-keyed-reconciliation.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/sheet-keyed-reconciliation"
+      },
+      "tags": [
+        "apify",
+        "google-sheets",
+        "reconciliation",
+        "sku"
+      ],
+      "category": "productivity",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-keyed-reconciliation"
+        }
+      },
+      "display_name": "htf-agentic-sheet-keyed-reconciliation",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-sheet-transfer-review",
+      "name": "htf-agentic-sheet-transfer-review",
+      "title": "Sheet Transfer Review | HTF Agentic",
+      "description": "Preview and verify a bounded Google Sheets transfer into a new tab with typed values. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/sheet-transfer-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/sheet-transfer-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/sheet-transfer-review"
+      },
+      "tags": [
+        "apify",
+        "google-sheets",
+        "data-transfer",
+        "verification"
+      ],
+      "category": "productivity",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review"
+        }
+      },
+      "display_name": "htf-agentic-sheet-transfer-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-storefront-catalog-review",
+      "name": "htf-agentic-storefront-catalog-review",
+      "title": "Storefront Catalog Review | HTF Agentic",
+      "description": "Review public Shopify and WooCommerce prices and availability with source and currency. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/storefront-catalog-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/storefront-catalog-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/storefront-catalog-review"
+      },
+      "tags": [
+        "apify",
+        "shopify",
+        "woocommerce",
+        "catalogue"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/storefront-catalog-review"
+        }
+      },
+      "display_name": "htf-agentic-storefront-catalog-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-taketwo-jobs-api",
+      "name": "htf-agentic-taketwo-jobs-api",
+      "title": "Take-Two Jobs API | HTF Agentic",
+      "description": "Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/taketwo-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/taketwo-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/taketwo-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/taketwo-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-taketwo-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-target-jobs-api",
+      "name": "htf-agentic-target-jobs-api",
+      "title": "Target Jobs API | HTF Agentic",
+      "description": "Collect Target job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/target-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/target-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/target-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/target-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-target-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-tech-stack-detector",
+      "name": "htf-agentic-tech-stack-detector",
+      "title": "Website Technology Detector | HTF Agentic",
+      "description": "Identify website technologies for lead qualification and competitor research. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/tech-stack-detector",
+      "homepage": "https://howthtechnologyfactory.pro/products/tech-stack-detector.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/tech-stack-detector"
+      },
+      "tags": [
+        "apify",
+        "web-research",
+        "technology-detection",
+        "lead-qualification"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector"
+        }
+      },
+      "display_name": "htf-agentic-tech-stack-detector",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-teleperformancebenelux-jobs-api",
+      "name": "htf-agentic-teleperformancebenelux-jobs-api",
+      "title": "Teleperformance Jobs API | HTF Agentic",
+      "description": "Collect Teleperformance roles across Benelux and Suriname, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/teleperformancebenelux-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/teleperformancebenelux-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/teleperformancebenelux-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/teleperformancebenelux-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-teleperformancebenelux-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-tiktok-comment-question-review",
+      "name": "htf-agentic-tiktok-comment-question-review",
+      "title": "TikTok Comment Question Review | HTF Agentic",
+      "description": "Rank questions found in permitted saved TikTok comments for content planning. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/tiktok-comment-question-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/tiktok-comment-question-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/tiktok-comment-question-review"
+      },
+      "tags": [
+        "apify",
+        "tiktok",
+        "audience-questions",
+        "content-planning"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review"
+        }
+      },
+      "display_name": "htf-agentic-tiktok-comment-question-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-tiktok-discovery-review",
+      "name": "htf-agentic-tiktok-discovery-review",
+      "title": "TikTok Discovery Change Review | HTF Agentic",
+      "description": "Compare two dated TikTok samples, with engagement changes and original source links. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/tiktok-discovery-review"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review"
+        }
+      },
+      "display_name": "htf-agentic-tiktok-discovery-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-trending-now-region-review",
+      "name": "htf-agentic-trending-now-region-review",
+      "title": "Trending Now Region Review | HTF Agentic",
+      "description": "Review current Google Trends topics by country and compare matching titles across regions. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/trending-now-region-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/trending-now-region-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/trending-now-region-review"
+      },
+      "tags": [
+        "apify",
+        "google-trends",
+        "regional-research",
+        "rss"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review"
+        }
+      },
+      "display_name": "htf-agentic-trending-now-region-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-tripadvisor-jobs-api",
+      "name": "htf-agentic-tripadvisor-jobs-api",
+      "title": "Tripadvisor Jobs API | HTF Agentic",
+      "description": "Collect Tripadvisor job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/tripadvisor-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/tripadvisor-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/tripadvisor-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/tripadvisor-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-tripadvisor-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-twilio-jobs-api",
+      "name": "htf-agentic-twilio-jobs-api",
+      "title": "Twilio Jobs API | HTF Agentic",
+      "description": "Collect Twilio job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/twilio-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/twilio-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/twilio-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-twilio-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-ups-jobs-api",
+      "name": "htf-agentic-ups-jobs-api",
+      "title": "UPS Jobs API | HTF Agentic",
+      "description": "Collect UPS job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/ups-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/ups-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/ups-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/ups-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-ups-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-walmart-jobs-api",
+      "name": "htf-agentic-walmart-jobs-api",
+      "title": "Walmart Jobs API | HTF Agentic",
+      "description": "Collect Walmart job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/walmart-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/walmart-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/walmart-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/walmart-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-walmart-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-website-business-contact-review",
+      "name": "htf-agentic-website-business-contact-review",
+      "title": "Website Business Contact Review | HTF Agentic",
+      "description": "Find published organisation inboxes, telephone links and contact forms with their source pages. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/website-business-contact-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/website-business-contact-review"
+      },
+      "tags": [
+        "apify",
+        "business-contacts",
+        "public-websites",
+        "lead-research"
+      ],
+      "category": "productivity",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review"
+        }
+      },
+      "display_name": "htf-agentic-website-business-contact-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-wellsfargo-jobs-api",
+      "name": "htf-agentic-wellsfargo-jobs-api",
+      "title": "Wells Fargo Jobs API | HTF Agentic",
+      "description": "Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/wellsfargo-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/wellsfargo-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/wellsfargo-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-wellsfargo-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-wise-jobs-api",
+      "name": "htf-agentic-wise-jobs-api",
+      "title": "Wise Jobs API | HTF Agentic",
+      "description": "Collect Wise job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/wise-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/wise-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/wise-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-wise-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-workday-jobs-api",
+      "name": "htf-agentic-workday-jobs-api",
+      "title": "Workday Jobs API | HTF Agentic",
+      "description": "Collect Workday careers listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/workday-jobs-api",
+      "homepage": "https://howthtechnologyfactory.pro/products/workday-jobs-api.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/workday-jobs-api"
+      },
+      "tags": [
+        "apify",
+        "jobs",
+        "recruitment",
+        "hiring-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/workday-jobs-api"
+        }
+      },
+      "display_name": "htf-agentic-workday-jobs-api",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-x-post-evidence-review",
+      "name": "htf-agentic-x-post-evidence-review",
+      "title": "X Post Evidence Review | HTF Agentic",
+      "description": "Find cited links to X posts and check whether selected posts are available as embeds. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/x-post-evidence-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/x-post-evidence-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/x-post-evidence-review"
+      },
+      "tags": [
+        "apify",
+        "x",
+        "citations",
+        "evidence-review"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/x-post-evidence-review"
+        }
+      },
+      "display_name": "htf-agentic-x-post-evidence-review",
+      "source": "Local Servers"
+    },
+    {
+      "slug": "htf-agentic-youtube-video-review",
+      "name": "htf-agentic-youtube-video-review",
+      "title": "YouTube Video Review Queue | HTF Agentic",
+      "description": "Create a dated watch, cite or skip queue from eligible YouTube results, with source links. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/youtube-video-review",
+      "homepage": "https://howthtechnologyfactory.pro/products/youtube-video-review.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/youtube-video-review"
+      },
+      "tags": [
+        "apify",
+        "instagram",
+        "content-planning",
+        "public-data"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review"
+        }
+      },
+      "display_name": "htf-agentic-youtube-video-review",
+      "source": "Local Servers"
     },
     {
       "name": "orkas-videostudio",

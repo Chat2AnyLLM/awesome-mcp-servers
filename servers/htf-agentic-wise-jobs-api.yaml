@@ -1,0 +1,20 @@
+slug: htf-agentic-wise-jobs-api
+name: htf-agentic-wise-jobs-api
+title: "Wise Jobs API | HTF Agentic"
+description: "Collect Wise job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/wise-jobs-api"
+homepage: "https://howthtechnologyfactory.pro/products/wise-jobs-api.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/wise-jobs-api"
+tags:
+  - "apify"
+  - "jobs"
+  - "recruitment"
+  - "hiring-data"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/wise-jobs-api"

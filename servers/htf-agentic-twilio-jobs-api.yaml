@@ -1,0 +1,20 @@
+slug: htf-agentic-twilio-jobs-api
+name: htf-agentic-twilio-jobs-api
+title: "Twilio Jobs API | HTF Agentic"
+description: "Collect Twilio job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/twilio-jobs-api"
+homepage: "https://howthtechnologyfactory.pro/products/twilio-jobs-api.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/twilio-jobs-api"
+tags:
+  - "apify"
+  - "jobs"
+  - "recruitment"
+  - "hiring-data"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/twilio-jobs-api"

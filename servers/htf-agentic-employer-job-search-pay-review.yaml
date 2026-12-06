@@ -1,0 +1,20 @@
+slug: htf-agentic-employer-job-search-pay-review
+name: htf-agentic-employer-job-search-pay-review
+title: "Employer Job Search and Pay Review | HTF Agentic"
+description: "Search employer boards from Ashby, Greenhouse and Lever and compare published pay bands. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/employer-job-search-pay-review"
+homepage: "https://howthtechnologyfactory.pro/products/employer-job-search-pay-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/employer-job-search-pay-review"
+tags:
+  - "apify"
+  - "job-search"
+  - "compensation"
+  - "employer-boards"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/employer-job-search-pay-review"

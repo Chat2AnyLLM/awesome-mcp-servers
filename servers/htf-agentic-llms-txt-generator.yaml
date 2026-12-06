@@ -1,0 +1,20 @@
+slug: htf-agentic-llms-txt-generator
+name: htf-agentic-llms-txt-generator
+title: "llms.txt Generator | HTF Agentic"
+description: "Generate llms.txt from a website's public pages and metadata. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/llms-txt-generator"
+homepage: "https://howthtechnologyfactory.pro/products/llms-txt-generator.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/llms-txt-generator"
+tags:
+  - "apify"
+  - "llms-txt"
+  - "website-audit"
+  - "ai-discovery"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator"

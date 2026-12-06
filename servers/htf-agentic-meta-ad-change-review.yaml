@@ -1,0 +1,20 @@
+slug: htf-agentic-meta-ad-change-review
+name: htf-agentic-meta-ad-change-review
+title: "Meta Ad Library Change Review | HTF Agentic"
+description: "Compare two dated Meta Ad Library samples and review changes with source evidence. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/meta-ad-change-review"
+homepage: "https://howthtechnologyfactory.pro/products/meta-ad-change-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/meta-ad-change-review"
+tags:
+  - "apify"
+  - "meta"
+  - "advertising"
+  - "change-review"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review"

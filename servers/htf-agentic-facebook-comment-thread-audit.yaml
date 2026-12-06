@@ -1,0 +1,20 @@
+slug: htf-agentic-facebook-comment-thread-audit
+name: htf-agentic-facebook-comment-thread-audit
+title: "Facebook Comment Thread Audit | HTF Agentic"
+description: "Audit saved Facebook comment threads and spot replies with missing parent records. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/facebook-comment-thread-audit"
+homepage: "https://howthtechnologyfactory.pro/products/facebook-comment-thread-audit.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/facebook-comment-thread-audit"
+tags:
+  - "apify"
+  - "facebook"
+  - "comments"
+  - "data-quality"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/facebook-comment-thread-audit"

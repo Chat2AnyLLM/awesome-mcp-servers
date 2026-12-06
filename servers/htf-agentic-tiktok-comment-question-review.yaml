@@ -1,0 +1,20 @@
+slug: htf-agentic-tiktok-comment-question-review
+name: htf-agentic-tiktok-comment-question-review
+title: "TikTok Comment Question Review | HTF Agentic"
+description: "Rank questions found in permitted saved TikTok comments for content planning. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/tiktok-comment-question-review"
+homepage: "https://howthtechnologyfactory.pro/products/tiktok-comment-question-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/tiktok-comment-question-review"
+tags:
+  - "apify"
+  - "tiktok"
+  - "audience-questions"
+  - "content-planning"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/tiktok-comment-question-review"

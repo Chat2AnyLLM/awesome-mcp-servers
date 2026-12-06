@@ -1,0 +1,20 @@
+slug: htf-agentic-legal-entity-identity-review
+name: htf-agentic-legal-entity-identity-review
+title: "Legal Entity Identity Review | HTF Agentic"
+description: "Review legal names and countries against LEI records, with ambiguity flags and dated evidence. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/legal-entity-identity-review"
+homepage: "https://howthtechnologyfactory.pro/products/legal-entity-identity-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/legal-entity-identity-review"
+tags:
+  - "apify"
+  - "lei"
+  - "legal-entities"
+  - "identity-review"
+category: data
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/legal-entity-identity-review"

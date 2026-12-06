@@ -1,0 +1,20 @@
+slug: htf-agentic-trending-now-region-review
+name: htf-agentic-trending-now-region-review
+title: "Trending Now Region Review | HTF Agentic"
+description: "Review current Google Trends topics by country and compare matching titles across regions. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/trending-now-region-review"
+homepage: "https://howthtechnologyfactory.pro/products/trending-now-region-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/trending-now-region-review"
+tags:
+  - "apify"
+  - "google-trends"
+  - "regional-research"
+  - "rss"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/trending-now-region-review"

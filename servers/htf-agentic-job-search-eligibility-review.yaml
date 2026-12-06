@@ -1,0 +1,20 @@
+slug: htf-agentic-job-search-eligibility-review
+name: htf-agentic-job-search-eligibility-review
+title: "Job Search and Eligibility Review | HTF Agentic"
+description: "Shortlist open USAJOBS and Jobicy postings with reported pay and eligibility details. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/job-search-eligibility-review"
+homepage: "https://howthtechnologyfactory.pro/products/job-search-eligibility-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/job-search-eligibility-review"
+tags:
+  - "apify"
+  - "job-search"
+  - "eligibility"
+  - "usa-jobs"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/job-search-eligibility-review"

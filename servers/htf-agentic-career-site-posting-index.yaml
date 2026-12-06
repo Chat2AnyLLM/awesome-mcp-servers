@@ -1,0 +1,20 @@
+slug: htf-agentic-career-site-posting-index
+name: htf-agentic-career-site-posting-index
+title: "Career Site Posting Index | HTF Agentic"
+description: "Find source-linked postings by employer domain and check whether saved jobs were removed. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/career-site-posting-index"
+homepage: "https://howthtechnologyfactory.pro/products/career-site-posting-index.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/career-site-posting-index"
+tags:
+  - "apify"
+  - "job-search"
+  - "employer-domains"
+  - "change-review"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/career-site-posting-index"

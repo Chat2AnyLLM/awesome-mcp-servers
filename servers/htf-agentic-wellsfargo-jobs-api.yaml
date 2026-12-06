@@ -1,0 +1,20 @@
+slug: htf-agentic-wellsfargo-jobs-api
+name: htf-agentic-wellsfargo-jobs-api
+title: "Wells Fargo Jobs API | HTF Agentic"
+description: "Collect Wells Fargo job listings as JSON or CSV, with change detection and hiring reports. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/wellsfargo-jobs-api"
+homepage: "https://howthtechnologyfactory.pro/products/wellsfargo-jobs-api.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/wellsfargo-jobs-api"
+tags:
+  - "apify"
+  - "jobs"
+  - "recruitment"
+  - "hiring-data"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/wellsfargo-jobs-api"

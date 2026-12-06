@@ -1,0 +1,20 @@
+slug: htf-agentic-food-venue-review
+name: htf-agentic-food-venue-review
+title: "UK Food Venue Finder | HTF Agentic"
+description: "Compare UK food venue samples and recheck a shortlist against official hygiene inspection records. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/food-venue-review"
+homepage: "https://howthtechnologyfactory.pro/products/uk-food-venue-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/food-venue-review"
+tags:
+  - "apify"
+  - "uk"
+  - "food-hygiene"
+  - "venue-research"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/food-venue-review"

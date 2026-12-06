@@ -1,0 +1,20 @@
+slug: htf-agentic-facebook-post-change-review
+name: htf-agentic-facebook-post-change-review
+title: "Facebook Page Post Change Review | HTF Agentic"
+description: "Review changes in reported likes, comments and shares across two Facebook Page samples. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/facebook-post-change-review"
+homepage: "https://howthtechnologyfactory.pro/products/facebook-post-change-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/facebook-post-change-review"
+tags:
+  - "apify"
+  - "instagram"
+  - "content-planning"
+  - "public-data"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/facebook-post-change-review"

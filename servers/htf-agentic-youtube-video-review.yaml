@@ -1,0 +1,20 @@
+slug: htf-agentic-youtube-video-review
+name: htf-agentic-youtube-video-review
+title: "YouTube Video Review Queue | HTF Agentic"
+description: "Create a dated watch, cite or skip queue from eligible YouTube results, with source links. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/youtube-video-review"
+homepage: "https://howthtechnologyfactory.pro/products/youtube-video-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/youtube-video-review"
+tags:
+  - "apify"
+  - "instagram"
+  - "content-planning"
+  - "public-data"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/youtube-video-review"

@@ -1,0 +1,20 @@
+slug: htf-agentic-google-maps-place-review
+name: htf-agentic-google-maps-place-review
+title: "Google Maps Place ID Review | HTF Agentic"
+description: "Review supplied location rows before linking them to Google Maps. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/google-maps-place-review"
+homepage: "https://howthtechnologyfactory.pro/products/google-maps-place-review.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/google-maps-place-review"
+tags:
+  - "apify"
+  - "web-research"
+  - "technology-detection"
+  - "lead-qualification"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review"

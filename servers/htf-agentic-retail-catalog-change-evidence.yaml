@@ -1,0 +1,20 @@
+slug: htf-agentic-retail-catalog-change-evidence
+name: htf-agentic-retail-catalog-change-evidence
+title: "Barcode Price History | HTF Agentic"
+description: "Compare dated barcode price observations from Open Prices by retailer, date and currency. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/retail-catalog-change-evidence"
+homepage: "https://howthtechnologyfactory.pro/products/barcode-price-history.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/retail-catalog-change-evidence"
+tags:
+  - "apify"
+  - "barcode"
+  - "price-history"
+  - "open-prices"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/retail-catalog-change-evidence"
