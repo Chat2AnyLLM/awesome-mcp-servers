@@ -1,0 +1,20 @@
+slug: htf-agentic-news-coverage-evidence
+name: htf-agentic-news-coverage-evidence
+title: "News Coverage Evidence | HTF Agentic"
+description: "Find source-linked GDELT coverage and GOV.UK announcements with dates and coverage notes. Connect with Apify sign-in or an Apify API token. Apify usage charges may apply."
+url: "https://apify.com/apifmcpfactory/news-coverage-evidence"
+homepage: "https://howthtechnologyfactory.pro/products/news-coverage-evidence.html"
+repository:
+  type: git
+  url: "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/news-coverage-evidence"
+tags:
+  - "apify"
+  - "news-research"
+  - "source-verification"
+  - "public-data"
+category: web
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence"
