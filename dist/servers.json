@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-06T11:10:08Z",
-  "count": 389,
+  "generated_at": "2026-12-06T12:59:54Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -26,6 +26,32 @@
       },
       "source": "Local Servers",
       "license": "Proprietary"
+    },
+    {
+      "slug": "htf-agentic-llms-txt-checker",
+      "name": "htf-agentic-llms-txt-checker",
+      "title": "llms.txt Checker: AI Readiness Audit | HTF Agentic",
+      "description": "Audits llms.txt, AI crawler access and sitemap presence and returns a score and fixes. The hosted MCP endpoint uses Apify sign-in or an Apify API token. Apify usage charges may apply.",
+      "url": "https://apify.com/apifmcpfactory/llms-txt-checker",
+      "homepage": "https://howthtechnologyfactory.pro/products/llms-txt-checker.html",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/llms-txt-checker"
+      },
+      "tags": [
+        "website-audit",
+        "llms-txt"
+      ],
+      "category": "web",
+      "author": "apifymcpfactory-droid",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker"
+        }
+      },
+      "display_name": "htf-agentic-llms-txt-checker",
+      "source": "Local Servers"
     },
     {
       "name": "orkas-videostudio",
