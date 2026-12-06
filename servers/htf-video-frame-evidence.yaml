@@ -1,0 +1,19 @@
+slug: htf-video-frame-evidence
+name: htf-video-frame-evidence
+title: Video Frame Evidence | HTF Agentic
+description: Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps. Apify OAuth is required and Actor usage is billed by Apify.
+url: https://apify.com/apifmcpfactory/video-frame-evidence
+homepage: https://howthtechnologyfactory.pro/products/video-frame-evidence.html
+repository:
+  type: git
+  url: https://github.com/apifymcpfactory-droid/mcp-factory-servers/tree/main/apify/video-frame-evidence
+tags:
+  - video-editing
+  - webm
+  - contact-sheet
+category: productivity
+author: apifymcpfactory-droid
+installations:
+  remote:
+    type: http
+    url: https://mcp.apify.com?tools=apifmcpfactory/video-frame-evidence
