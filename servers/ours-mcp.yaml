@@ -1,0 +1,16 @@
+slug: ours-mcp
+title: OursMeme Perpetual DEX MCP
+description: Remote Streamable HTTP MCP servers and CLI bridge for reading BNB Chain perpetual futures markets (BTC, ETH, 24/7 Pyth XAU gold), preparing unsigned calldata, and executing scoped-session trades. Currently live on BNB Chain testnet.
+url: https://github.com/muranwirebaugh-cmyk/ours-mcp
+tags:
+  - defi
+  - trading
+  - bnb-chain
+  - remote-mcp
+category: data
+author: muranwirebaugh-cmyk
+license: MIT
+installations:
+  remote:
+    type: http
+    url: https://devapi.ours.meme/api/mcp

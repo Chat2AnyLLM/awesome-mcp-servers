@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-08T00:11:25Z",
-  "count": 389,
+  "generated_at": "2026-12-08T03:35:44Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -63,6 +63,30 @@
       "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
       "category": "Media Creation",
       "source": "Local Servers"
+    },
+    {
+      "name": "ours-mcp",
+      "display_name": "OursMeme Perpetual DEX MCP",
+      "slug": "ours-mcp",
+      "title": "OursMeme Perpetual DEX MCP",
+      "description": "Remote Streamable HTTP MCP servers and CLI bridge for reading BNB Chain perpetual futures markets (BTC, ETH, 24/7 Pyth XAU gold), preparing unsigned calldata, and executing scoped-session trades. Currently live on BNB Chain testnet.",
+      "url": "https://github.com/muranwirebaugh-cmyk/ours-mcp",
+      "tags": [
+        "defi",
+        "trading",
+        "bnb-chain",
+        "remote-mcp"
+      ],
+      "category": "data",
+      "author": "muranwirebaugh-cmyk",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://devapi.ours.meme/api/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "MIT"
     },
     {
       "name": "process-street-mcp",
