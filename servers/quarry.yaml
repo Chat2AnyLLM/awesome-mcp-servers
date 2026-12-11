@@ -1,0 +1,16 @@
+slug: quarry
+title: Quarry
+description: Read saved manuscripts, check story continuity, and maintain linked characters, locations, lore, and notes in your Quarry worlds. Hosted Streamable HTTP with Story Shack OAuth. Reading is available with a Free account. Saving changes requires Premium.
+url: https://thestoryshack.com/writer-mcp/
+tags:
+  - writing
+  - worldbuilding
+  - story-continuity
+  - oauth
+category: productivity
+author: relgrowth
+license: Proprietary
+installations:
+  remote:
+    type: http
+    url: https://mcp.quarry.thestoryshack.com/mcp
