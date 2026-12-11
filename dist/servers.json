@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-11T04:10:17Z",
-  "count": 389,
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -83,6 +83,30 @@
         "remote": {
           "type": "http",
           "url": "https://mcp.process.st/"
+        }
+      },
+      "source": "Local Servers",
+      "license": "Proprietary"
+    },
+    {
+      "name": "quarry",
+      "display_name": "Quarry",
+      "slug": "quarry",
+      "title": "Quarry",
+      "description": "Read saved manuscripts, check story continuity, and maintain linked characters, locations, lore, and notes in your Quarry worlds. Hosted Streamable HTTP with Story Shack OAuth. Reading is available with a Free account. Saving changes requires Premium.",
+      "url": "https://thestoryshack.com/writer-mcp/",
+      "tags": [
+        "writing",
+        "worldbuilding",
+        "story-continuity",
+        "oauth"
+      ],
+      "category": "productivity",
+      "author": "relgrowth",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.quarry.thestoryshack.com/mcp"
         }
       },
       "source": "Local Servers",
