@@ -1,0 +1,17 @@
+slug: vidmoat
+title: Vidmoat MCP
+description: Hosted AI video editor with a remote MCP server. Agents can import footage, edit a real multi-track timeline, preview rendered frames and render MP4s, and the same project can be opened in the Vidmoat web editor. OAuth or Bearer API key; test keys are free on every plan, live keys need the Studio plan.
+url: https://developer.vidmoat.com/developer/docs/mcp
+tags:
+  - video
+  - video-editing
+  - media
+  - remote
+  - oauth
+category: other
+author: fredabila
+license: Proprietary
+installations:
+  remote:
+    type: http
+    url: https://api.vidmoat.com/api/mcp
