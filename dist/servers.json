@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-12T11:36:52Z",
-  "count": 389,
+  "generated_at": "2026-12-12T23:36:05Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -22,6 +22,31 @@
         "remote": {
           "type": "http",
           "url": "https://api.app.firstsales.io/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "Proprietary"
+    },
+    {
+      "name": "lead-scorer",
+      "display_name": "Lead Scorer MCP",
+      "slug": "lead-scorer",
+      "title": "Lead Scorer MCP",
+      "description": "Run B2B marketing and sales from your AI agent. Monitor posts and comments, schedule approved LinkedIn content, qualify prospects, prepare outreach, and track opportunities through closing in a shared Lead Scorer workspace. The hosted Streamable HTTP endpoint uses OAuth. Standard MCP access is available on the free CRM plan. Some enrichment consumes credits. The companion plugin and its 32 skills are documented at https://lead-scorer.com/plugin.",
+      "url": "https://lead-scorer.com/docs/mcp",
+      "tags": [
+        "marketing",
+        "sales",
+        "crm",
+        "linkedin",
+        "oauth"
+      ],
+      "category": "productivity",
+      "author": "nymphar-ai",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.lead-scorer.com/mcp"
         }
       },
       "source": "Local Servers",
