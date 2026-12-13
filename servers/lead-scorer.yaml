@@ -1,0 +1,27 @@
+slug: lead-scorer
+title: Lead Scorer MCP
+description: >-
+  Run B2B marketing and sales from your AI agent. Monitor posts and comments,
+  schedule approved LinkedIn content, qualify prospects, prepare outreach, and
+  track opportunities through closing in a shared Lead Scorer workspace. The
+  hosted Streamable HTTP endpoint uses OAuth. Standard MCP access is available
+  on the free CRM plan. Some enrichment consumes credits. The companion plugin
+  and its 32 skills are documented at https://lead-scorer.com/plugin.
+url: https://lead-scorer.com/docs/mcp
+homepage: https://lead-scorer.com/mcp-server
+repository:
+  type: git
+  url: https://github.com/nymphar-ai/lead-scorer-plugin
+tags:
+  - marketing
+  - sales
+  - crm
+  - linkedin
+  - oauth
+category: productivity
+author: nymphar-ai
+license: Proprietary
+installations:
+  remote:
+    type: http
+    url: https://mcp.lead-scorer.com/mcp
