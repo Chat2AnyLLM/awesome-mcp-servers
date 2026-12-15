@@ -1,0 +1,18 @@
+slug: health-vietnam
+title: Health Vietnam MCP
+description: Zero-auth Remote Streamable HTTP MCP server providing 8-language evidence-based medical search, a 2-level medical knowledge graph, and 37 stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), paired with 5 installable SKILL.md clinical/nutrition skills and a 15-language health directory.
+url: https://github.com/healthvietnam/healthvietnam.com
+homepage: https://healthvietnam.com/en/ai-agent
+tags:
+  - healthcare
+  - medical
+  - nutrition
+  - calculators
+  - remote
+category: data
+author: healthvietnam
+license: CC-BY-4.0
+installations:
+  remote:
+    type: http
+    url: https://healthvietnam.com/mcp

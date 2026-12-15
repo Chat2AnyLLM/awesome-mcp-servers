@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-14T08:22:52Z",
-  "count": 389,
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -26,6 +26,31 @@
       },
       "source": "Local Servers",
       "license": "Proprietary"
+    },
+    {
+      "name": "health-vietnam",
+      "display_name": "Health Vietnam MCP",
+      "slug": "health-vietnam",
+      "title": "Health Vietnam MCP",
+      "description": "Zero-auth Remote Streamable HTTP MCP server providing 8-language evidence-based medical search, a 2-level medical knowledge graph, and 37 stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), paired with 5 installable SKILL.md clinical/nutrition skills and a 15-language health directory.",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "tags": [
+        "healthcare",
+        "medical",
+        "nutrition",
+        "calculators",
+        "remote"
+      ],
+      "category": "data",
+      "author": "healthvietnam",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://healthvietnam.com/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "CC-BY-4.0"
     },
     {
       "name": "orkas-videostudio",
