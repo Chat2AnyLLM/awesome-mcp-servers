@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-18T00:01:31Z",
-  "count": 389,
+  "generated_at": "2026-12-18T00:13:31Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -26,6 +26,31 @@
       },
       "source": "Local Servers",
       "license": "Proprietary"
+    },
+    {
+      "name": "magic-hour-mcp",
+      "display_name": "Magic Hour MCP",
+      "slug": "magic-hour-mcp",
+      "title": "Magic Hour MCP",
+      "description": "Official Magic Hour MCP server for AI video, image, and audio generation and editing (text-to-video, image-to-video, lip sync, voice cloning, and face swap) via hosted Streamable HTTP or local stdio.",
+      "url": "https://magichour.ai/mcp",
+      "tags": [
+        "video",
+        "image",
+        "audio",
+        "media",
+        "remote"
+      ],
+      "category": "ai-ml",
+      "author": "magichourhq",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.magichour.ai/"
+        }
+      },
+      "source": "Local Servers",
+      "license": "Apache-2.0"
     },
     {
       "name": "orkas-videostudio",

@@ -1,0 +1,21 @@
+slug: magic-hour-mcp
+title: Magic Hour MCP
+description: Official Magic Hour MCP server for AI video, image, and audio generation and editing (text-to-video, image-to-video, lip sync, voice cloning, and face swap) via hosted Streamable HTTP or local stdio.
+url: https://magichour.ai/mcp
+repository:
+  type: git
+  url: https://github.com/magichourhq/magic-hour-mcp
+homepage: https://magichour.ai/mcp
+tags:
+  - video
+  - image
+  - audio
+  - media
+  - remote
+category: ai-ml
+author: magichourhq
+license: Apache-2.0
+installations:
+  remote:
+    type: http
+    url: https://mcp.magichour.ai/
