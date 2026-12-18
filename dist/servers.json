@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-18T06:01:14Z",
-  "count": 389,
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -63,6 +63,36 @@
       "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
       "category": "Media Creation",
       "source": "Local Servers"
+    },
+    {
+      "name": "plugmcp-mcp",
+      "display_name": "PlugMCP directory MCP",
+      "slug": "plugmcp-mcp",
+      "title": "PlugMCP directory MCP",
+      "description": "Searches the PlugMCP directory of MCP servers and agent skills, compares servers, and returns the install config for the client. Remote Streamable HTTP at https://plugmcp.ai/mcp-server or stdio via npx -y plugmcp-mcp.",
+      "url": "https://github.com/plugmcp-ai/plugmcp-mcp",
+      "tags": [
+        "mcp",
+        "directory",
+        "discovery",
+        "search",
+        "agent-skills"
+      ],
+      "category": "developer-tools",
+      "author": "plugmcp-ai",
+      "installations": {
+        "npm": {
+          "type": "npm",
+          "command": "npx",
+          "args": [
+            "-y",
+            "plugmcp-mcp"
+          ]
+        }
+      },
+      "source": "Local Servers",
+      "npm": "plugmcp-mcp",
+      "license": "MIT"
     },
     {
       "name": "process-street-mcp",
