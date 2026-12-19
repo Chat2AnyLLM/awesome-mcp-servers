@@ -1,0 +1,12 @@
+slug: editorial-doc-mcp
+title: Editorial Doc MCP
+description: Generate 300 DPI CJK/Latin editorial charts, 16:9 widescreen PPTX decks, executive DOCX reports, and formula-driven XLSX workbooks locally via MCP stdio.
+url: https://github.com/taibaosen/editorial-doc-mcp
+tags:
+  - documents
+  - pptx
+  - docx
+  - xlsx
+  - charts
+category: productivity
+author: taibaosen
