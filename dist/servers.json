@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-20T14:57:59Z",
+  "generated_at": "2026-12-20T16:35:26Z",
   "count": 389,
   "servers": [
     {
@@ -8,7 +8,7 @@
       "display_name": "FirstSales MCP",
       "slug": "firstsales-mcp",
       "title": "FirstSales MCP",
-      "description": "Connect AI agents to FirstSales CRM contacts, companies, deals, lists, and workflows, and create contacts in approved workspaces. Requires an eligible paid FirstSales account and workspace-scoped OAuth with PKCE. Hosted proprietary service.",
+      "description": "Read-only access for AI agents to FirstSales campaigns, contacts, companies, deals, activities and mailbox warm-up data. Requires a paid FirstSales account and workspace-scoped OAuth with PKCE. Hosted proprietary service; writes go through the FirstSales CLI and API, not the MCP server.",
       "url": "https://developer.firstsales.io/agents/mcp-server",
       "tags": [
         "crm",
