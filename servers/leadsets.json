@@ -1,0 +1,83 @@
+{
+  "name": "leadsets",
+  "display_name": "Leadsets",
+  "description": "Hosted remote MCP server that gives AI agents B2B people and company search, person and company enrichment, email verification, and company website and job scraping.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leadsets/leadsets-mcp"
+  },
+  "homepage": "https://www.leadsets.ai",
+  "author": {
+    "name": "leadsets"
+  },
+  "license": "MIT",
+  "categories": [
+    "Data Analysis",
+    "Business"
+  ],
+  "tags": [
+    "b2b data",
+    "lead generation",
+    "enrichment",
+    "email verification",
+    "sales",
+    "prospecting"
+  ],
+  "installations": {
+    "http": {
+      "type": "http",
+      "url": "https://mcp.leadsets.ai",
+      "description": "Connect to the hosted Leadsets MCP server over HTTP with an API key or OAuth sign-in",
+      "recommended": true
+    }
+  },
+  "examples": [
+    {
+      "title": "Search B2B prospects",
+      "description": "Find people by title, seniority, location and industry.",
+      "prompt": "Find VP of Sales at SaaS companies in the United States with 50 to 200 employees."
+    },
+    {
+      "title": "Verify an email",
+      "description": "Check whether a work email address is deliverable.",
+      "prompt": "Verify the email address jane@example.com."
+    }
+  ],
+  "tools": [
+    {
+      "name": "search_people",
+      "description": "Search B2B people by title, function, seniority, location, company size and industry."
+    },
+    {
+      "name": "search_companies",
+      "description": "Search B2B companies by industry, size, location and other filters."
+    },
+    {
+      "name": "enrich_person",
+      "description": "Enrich a person with contact and profile data."
+    },
+    {
+      "name": "enrich_company",
+      "description": "Enrich a company with firmographic data."
+    },
+    {
+      "name": "verify_email",
+      "description": "Verify whether an email address is deliverable."
+    },
+    {
+      "name": "scrape_company",
+      "description": "Scrape a company website."
+    },
+    {
+      "name": "scrape_jobs",
+      "description": "Scrape a company's job postings."
+    },
+    {
+      "name": "get_usage",
+      "description": "Check plan usage and remaining limits."
+    }
+  ],
+  "is_official": true,
+  "is_archived": false,
+  "docker_url": null
+}
