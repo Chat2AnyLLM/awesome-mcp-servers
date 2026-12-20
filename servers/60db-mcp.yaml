@@ -1,0 +1,16 @@
+slug: 60db-mcp
+title: 60db MCP
+description: Voice AI tools for agents from the 60db platform - text to speech, speech to text with speaker diarization, voice cloning, meeting notes, AI music, SIP dialer and call analysis. Hosted with OAuth or self-hosted from the MIT repo.
+url: https://github.com/60db-ai/mcp
+tags:
+  - text-to-speech
+  - speech-to-text
+  - voice
+  - audio
+category: ai-ml
+author: 60db-ai
+license: MIT
+installations:
+  remote:
+    type: http
+    url: https://mcp.60db.ai/mcp
