@@ -1,0 +1,16 @@
+slug: sealedin-mcp
+title: SealedIn MCP
+description: Discover models, prices and docs for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
+url: https://github.com/sealedin/sealedin.github.io/tree/main/mcp
+tags:
+  - privacy
+  - models
+  - uncensored
+  - abliterated
+category: ai-ml
+author: sealedin
+license: MIT
+installations:
+  remote:
+    type: http
+    url: https://sealedin-mcp.vercel.app/mcp

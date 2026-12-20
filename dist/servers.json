@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-19T23:38:48Z",
-  "count": 389,
+  "generated_at": "2026-12-20T00:09:24Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -118,6 +118,30 @@
       "source": "Local Servers",
       "docker": "ghcr.io/sandbaseai/sandbase-harness-mcp:0.3.8",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "sealedin-mcp",
+      "display_name": "SealedIn MCP",
+      "slug": "sealedin-mcp",
+      "title": "SealedIn MCP",
+      "description": "Discover models, prices and docs for a privacy-focused AI router without registration, including uncensored models and abliterated routes.",
+      "url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+      "tags": [
+        "privacy",
+        "models",
+        "uncensored",
+        "abliterated"
+      ],
+      "category": "ai-ml",
+      "author": "sealedin",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://sealedin-mcp.vercel.app/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "MIT"
     },
     {
       "name": "worklittle-jobs",
