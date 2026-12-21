@@ -1,0 +1,19 @@
+slug: quantdinger-mcp
+title: QuantDinger MCP
+description: Compare saved strategy backtests and inspect the parameters and cost assumptions behind each result with a scoped QuantDinger token.
+url: https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server
+tags:
+  - backtesting
+  - market-data
+  - finance
+category: data
+author: OpenByteInc
+license: Apache-2.0
+installations:
+  uvx:
+    type: uvx
+    command: uvx
+    args: ["quantdinger-mcp"]
+    env:
+      QUANTDINGER_BASE_URL: "${QUANTDINGER_BASE_URL}"
+      QUANTDINGER_AGENT_TOKEN: "${QUANTDINGER_AGENT_TOKEN}"
