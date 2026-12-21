@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-21T08:04:49Z",
-  "count": 389,
+  "generated_at": "2026-12-21T17:06:40Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -26,6 +26,31 @@
       },
       "source": "Local Servers",
       "license": "Proprietary"
+    },
+    {
+      "name": "neomundi-measurement-mcp",
+      "display_name": "NeoMundi Measurement MCP",
+      "slug": "neomundi-measurement-mcp",
+      "title": "NeoMundi Measurement MCP",
+      "description": "Node.js stdio server that measures AI application responses through the hosted NeoMundi API using an API key.",
+      "url": "https://github.com/neomundi-io/neomundi-measurement-mcp",
+      "tags": [
+        "ai-measurement",
+        "observability"
+      ],
+      "category": "ai-ml",
+      "author": "neomundi-io",
+      "installations": {
+        "source": {
+          "type": "stdio",
+          "command": "node",
+          "args": [
+            "runtime/stdio.mjs"
+          ]
+        }
+      },
+      "source": "Local Servers",
+      "license": "MIT"
     },
     {
       "name": "orkas-videostudio",
