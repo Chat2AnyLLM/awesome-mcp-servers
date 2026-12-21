@@ -1,0 +1,16 @@
+slug: neomundi-measurement-mcp
+title: NeoMundi Measurement MCP
+description: Node.js stdio server that measures AI application responses through the hosted NeoMundi API using an API key.
+url: https://github.com/neomundi-io/neomundi-measurement-mcp
+tags:
+  - ai-measurement
+  - observability
+category: ai-ml
+author: neomundi-io
+license: MIT
+installations:
+  source:
+    type: stdio
+    command: node
+    args:
+      - runtime/stdio.mjs
