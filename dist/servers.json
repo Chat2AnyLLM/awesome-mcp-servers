@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-23T16:06:48Z",
-  "count": 389,
+  "generated_at": "2026-12-23T18:13:20Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -118,6 +118,30 @@
       "source": "Local Servers",
       "docker": "ghcr.io/sandbaseai/sandbase-harness-mcp:0.3.8",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "sofia-mcp",
+      "display_name": "Sofia MCP",
+      "slug": "sofia-mcp",
+      "title": "Sofia MCP",
+      "description": "Draft and schedule social media posts, reuse images and review post performance through a hosted MCP server with OAuth.",
+      "url": "https://github.com/badjilounes/sofia-mcp",
+      "tags": [
+        "social-media",
+        "scheduling",
+        "analytics"
+      ],
+      "category": "communication",
+      "author": "badjilounes",
+      "installations": {
+        "http": {
+          "type": "http",
+          "url": "https://mcp.sofia-post.com",
+          "description": "Connect via Streamable HTTP and sign in to Sofia with OAuth.",
+          "recommended": true
+        }
+      },
+      "source": "Local Servers"
     },
     {
       "name": "worklittle-jobs",
