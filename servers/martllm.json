@@ -1,0 +1,52 @@
+{
+  "name": "martllm",
+  "display_name": "MartLLM",
+  "description": "Hosted MCP server for one API key over text, image, video, music and speech models: list models, price a request with quote, then make, edit or upscale media and check the balance. A keyless endpoint at /mcp/public covers model and price lookups with no key and no account.",
+  "homepage": "https://martllm.com/docs/mcp",
+  "url": "https://martllm.com/docs/mcp",
+  "author": {
+    "name": "MartLLM"
+  },
+  "license": "proprietary",
+  "category": "ai-ml",
+  "categories": [
+    "AI/ML",
+    "Media Generation"
+  ],
+  "tags": [
+    "mcp",
+    "remote",
+    "image",
+    "video",
+    "text-to-image",
+    "text-to-video",
+    "pricing",
+    "streamable-http"
+  ],
+  "installations": {
+    "streamable-http": {
+      "type": "streamable-http",
+      "url": "https://api.martllm.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MARTLLM_API_KEY}"
+      }
+    },
+    "oauth": {
+      "type": "streamable-http",
+      "url": "https://api.martllm.com/mcp/connect",
+      "description": "Sign in the browser instead of using a key."
+    },
+    "keyless-public": {
+      "type": "streamable-http",
+      "url": "https://api.martllm.com/mcp/public",
+      "description": "Read-only: list_models, get_model and quote. No key."
+    }
+  },
+  "arguments": {
+    "MARTLLM_API_KEY": {
+      "description": "MartLLM API key (mart_...), sent as a bearer token. Not needed for the keyless public endpoint.",
+      "required": false,
+      "example": "mart_your_key_here"
+    }
+  }
+}
