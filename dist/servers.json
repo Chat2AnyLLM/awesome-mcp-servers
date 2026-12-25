@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-25T08:39:01Z",
-  "count": 389,
+  "generated_at": "2026-12-25T15:39:58Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -50178,6 +50178,50 @@
       "title": "MarkItDown MCP Server",
       "url": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
       "category": "Media Creation",
+      "source": "Local Servers"
+    },
+    {
+      "display_name": "MartLLM",
+      "name": "martllm",
+      "description": "Remote MCP server for one account across 1,400+ chat, image, video, speech and music models: search models, quote a call's price before running it, then generate. Keyless model catalog and price quotes, OAuth or an API key for generation.",
+      "url": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/AL-Global-Org/martllm-claude-plugin"
+      },
+      "homepage": "https://martllm.com/docs/mcp",
+      "author": {
+        "name": "MartLLM"
+      },
+      "tags": [
+        "llm",
+        "media generation",
+        "model catalog",
+        "price quote",
+        "image generation",
+        "video generation",
+        "openai compatible"
+      ],
+      "categories": [
+        "AI & Machine Learning",
+        "Media Generation"
+      ],
+      "is_official": true,
+      "is_archived": false,
+      "installations": {
+        "claude-code": {
+          "type": "command",
+          "command": "npx",
+          "args": [
+            "-y",
+            "martllm",
+            "init"
+          ]
+        }
+      },
+      "slug": "martllm",
+      "title": "MartLLM",
+      "category": "AI & Machine Learning",
       "source": "Local Servers"
     },
     {
