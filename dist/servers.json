@@ -1,8 +1,33 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-26T01:55:05Z",
-  "count": 389,
+  "generated_at": "2026-12-26T04:30:19Z",
+  "count": 390,
   "servers": [
+    {
+      "name": "aikstockdata",
+      "display_name": "AI K-Stock Data",
+      "slug": "aikstockdata",
+      "title": "AI K-Stock Data",
+      "description": "Free, keyless Korean stock data API and remote MCP server for KOSPI, KOSDAQ and KONEX: T+1 settled closes, DART filings with receipt times, post-filing price paths, and quarterly and provisional earnings.",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "tags": [
+        "finance",
+        "korea",
+        "stocks",
+        "dart",
+        "mcp"
+      ],
+      "category": "data",
+      "author": "na77tech-creator",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://mcp.aikstockdata.com/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "MIT"
+    },
     {
       "name": "firstsales-mcp",
       "display_name": "FirstSales MCP",
