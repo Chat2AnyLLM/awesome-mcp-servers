@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-27T10:49:38Z",
+  "generated_at": "2026-12-27T16:13:12Z",
   "servers": {
-    "count": 389,
+    "count": 390,
     "file": "servers.json"
   },
   "sources": {
