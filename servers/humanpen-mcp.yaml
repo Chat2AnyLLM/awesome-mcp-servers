@@ -1,0 +1,23 @@
+slug: humanpen-mcp
+title: HumanPen MCP
+description: Document-level MCP server that rewrites .docx/.pptx in place (including Arabic body text), preserving formatting, tables, citations and formulas. Freemium API; new accounts include free credits.
+url: https://github.com/humanpen/humanpen-mcp
+tags:
+  - documents
+  - writing
+  - pptx
+  - docx
+  - arabic
+category: productivity
+author: humanpen
+license: Apache-2.0
+installations:
+  npm:
+    type: npm
+    command: npx
+    args:
+      - -y
+      - humanpen-mcp
+    env:
+      HUMANPEN_API_KEY: ${HUMANPEN_API_KEY}
+    description: Run the HumanPen MCP server with npx
