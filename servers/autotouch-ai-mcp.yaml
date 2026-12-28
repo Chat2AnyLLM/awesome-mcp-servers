@@ -1,0 +1,15 @@
+slug: autotouch-ai-mcp
+title: Autotouch AI MCP Server
+description: Official hosted Streamable HTTP MCP server (OAuth) for Autotouch AI B2B sales engagement — Research Tables, 5-provider verified email and mobile enrichment, CRM sync (Attio/HubSpot), multichannel sequences, and tasks.
+url: https://github.com/Autotouch-AI/autotouch-mcp
+tags:
+  - sales
+  - b2b
+  - crm
+  - outbound
+  - enrichment
+  - remote
+  - oauth
+category: productivity
+author: Autotouch-AI
+license: MIT
