@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-28T20:27:41Z",
-  "count": 389,
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -62,6 +62,30 @@
       "title": "OrkasVideoStudio",
       "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
       "category": "Media Creation",
+      "source": "Local Servers"
+    },
+    {
+      "name": "overdrive-lab-agent",
+      "display_name": "Overdrive Lab Agent",
+      "slug": "overdrive-lab-agent",
+      "title": "Overdrive Lab Agent",
+      "description": "Draft brand-specific social posts, review drafts, schedule approved posts and read performance reports from compatible AI apps.",
+      "url": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+      "tags": [
+        "social-media",
+        "scheduling",
+        "analytics"
+      ],
+      "category": "communication",
+      "author": "shifteddevlabs",
+      "installations": {
+        "http": {
+          "type": "http",
+          "url": "https://mcp.overdrivelab.com/mcp",
+          "description": "Connect via Streamable HTTP and sign in with OAuth. Costs $24.99 USD per brand monthly after a seven-day trial with a card required.",
+          "recommended": true
+        }
+      },
       "source": "Local Servers"
     },
     {
