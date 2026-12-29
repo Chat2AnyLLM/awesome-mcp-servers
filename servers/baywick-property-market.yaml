@@ -1,0 +1,11 @@
+slug: baywick-property-market
+title: Baywick Property Market
+description: Hosted, read-only MCP server for comparing recorded house sales in England and Wales. Free, with no account or API key.
+url: https://www.baywick.co.uk/developers/mcp/
+tags:
+  - real-estate
+  - uk
+  - open-data
+  - remote
+category: data
+author: gaurangtorvekar
