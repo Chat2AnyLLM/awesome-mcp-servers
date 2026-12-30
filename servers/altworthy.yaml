@@ -1,0 +1,14 @@
+slug: altworthy
+title: Altworthy
+description: Find alternatives to Big Tech apps and check dated sources for ownership, pricing and licenses.
+url: https://github.com/robertkeus/altworthy-mcp
+tags:
+  - software
+  - alternatives
+  - ownership
+category: data
+author: robertkeus
+installations:
+  remote:
+    type: http
+    url: https://altworthy.com/mcp

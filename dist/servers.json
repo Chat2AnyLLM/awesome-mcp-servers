@@ -1,8 +1,30 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-30T07:43:07Z",
-  "count": 389,
+  "generated_at": "2026-12-30T14:13:08Z",
+  "count": 390,
   "servers": [
+    {
+      "name": "altworthy",
+      "display_name": "Altworthy",
+      "slug": "altworthy",
+      "title": "Altworthy",
+      "description": "Find alternatives to Big Tech apps and check dated sources for ownership, pricing and licenses.",
+      "url": "https://github.com/robertkeus/altworthy-mcp",
+      "tags": [
+        "software",
+        "alternatives",
+        "ownership"
+      ],
+      "category": "data",
+      "author": "robertkeus",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://altworthy.com/mcp"
+        }
+      },
+      "source": "Local Servers"
+    },
     {
       "name": "firstsales-mcp",
       "display_name": "FirstSales MCP",
