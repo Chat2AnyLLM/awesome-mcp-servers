@@ -1,8 +1,31 @@
 {
   "version": "1.0.0",
   "generated_at": "2026-12-31T09:58:32Z",
-  "count": 389,
+  "count": 390,
   "servers": [
+    {
+      "name": "agentfirmware",
+      "display_name": "AgentFirmware",
+      "slug": "agentfirmware",
+      "title": "AgentFirmware",
+      "description": "One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run.",
+      "url": "https://github.com/SweetKenneth/agentfirmware-mcp",
+      "tags": [
+        "developer-tools",
+        "agents",
+        "remote"
+      ],
+      "category": "developer-tools",
+      "author": "SweetKenneth",
+      "installations": {
+        "remote": {
+          "type": "http",
+          "url": "https://agentfirmware.com/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "Apache-2.0"
+    },
     {
       "name": "firstsales-mcp",
       "display_name": "FirstSales MCP",
