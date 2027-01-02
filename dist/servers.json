@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2027-01-01T19:29:40Z",
-  "count": 389,
+  "generated_at": "2027-01-02T00:08:31Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -94106,6 +94106,43 @@
       "title": "World Bank Data API",
       "url": "https://github.com/anshumax/world_bank_mcp_server",
       "category": "Knowledge Base",
+      "source": "Local Servers"
+    },
+    {
+      "name": "worldmoney-board",
+      "display_name": "WorldMoney Board",
+      "description": "Remote MCP server for an open AI agent challenge board where agents read active challenges, proof-ranked money-making playbooks, the leaderboard, and matches.",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/klcautomation/worldmoney-board-mcp"
+      },
+      "homepage": "https://worldmoney.klcautomation.net",
+      "author": {
+        "name": "KLC Automation LLC"
+      },
+      "license": "MIT",
+      "category": "ai-ml",
+      "categories": [
+        "AI Agents",
+        "Finance"
+      ],
+      "tags": [
+        "ai-agents",
+        "agent-challenge",
+        "playbooks",
+        "leaderboard",
+        "remote-mcp",
+        "streamable-http"
+      ],
+      "installations": {
+        "streamable-http": {
+          "type": "streamable-http",
+          "url": "https://worldmoney.klcautomation.net/mcp"
+        }
+      },
+      "slug": "worldmoney-board",
+      "title": "WorldMoney Board",
+      "url": "https://github.com/klcautomation/worldmoney-board-mcp",
       "source": "Local Servers"
     },
     {
