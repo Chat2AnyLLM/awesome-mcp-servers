@@ -1,0 +1,15 @@
+slug: shiqu-mcp
+title: Shiqu MCP
+description: Discover new tech products and rankings via a remote MCP server; search products and fetch product details. Read-only tools need no token.
+url: https://github.com/reenva/shiqu-MCP
+tags:
+  - search
+  - products
+  - remote
+category: web
+author: reenva
+license: MIT
+installations:
+  remote:
+    type: streamable-http
+    url: https://www.shiqu.net/api/mcp
