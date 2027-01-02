@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2027-01-02T00:59:22Z",
-  "count": 389,
+  "generated_at": "2027-01-02T03:33:57Z",
+  "count": 390,
   "servers": [
     {
       "name": "firstsales-mcp",
@@ -118,6 +118,29 @@
       "source": "Local Servers",
       "docker": "ghcr.io/sandbaseai/sandbase-harness-mcp:0.3.8",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "shiqu-mcp",
+      "display_name": "Shiqu MCP",
+      "slug": "shiqu-mcp",
+      "title": "Shiqu MCP",
+      "description": "Discover new tech products and rankings via a remote MCP server; search products and fetch product details. Read-only tools need no token.",
+      "url": "https://github.com/reenva/shiqu-MCP",
+      "tags": [
+        "search",
+        "products",
+        "remote"
+      ],
+      "category": "web",
+      "author": "reenva",
+      "installations": {
+        "remote": {
+          "type": "streamable-http",
+          "url": "https://www.shiqu.net/api/mcp"
+        }
+      },
+      "source": "Local Servers",
+      "license": "MIT"
     },
     {
       "name": "worklittle-jobs",
